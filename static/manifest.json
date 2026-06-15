@@ -1,0 +1,18 @@
+{
+  "name": "SunWatch",
+  "short_name": "SunWatch",
+  "description": "Local SunPower / SunStrong solar monitoring",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c1220",
+  "theme_color": "#0c1220",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Ccircle cx='256' cy='256' r='256' fill='%230c1220'/%3E%3Ccircle cx='256' cy='220' r='90' fill='%23ff8200'/%3E%3Cpath fill='%23ffb347' d='M256 90 L266 170 L246 170 Z M256 350 L266 430 L246 430 Z M90 220 L170 230 L170 210 Z M342 220 L422 230 L422 210 Z M130 130 L190 190 L175 205 Z M322 235 L382 295 L367 310 Z M130 310 L190 250 L175 235 Z M322 205 L382 145 L367 130 Z'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
